@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "filing_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "candidate_companies": 9487,
+  "sampled_companies": 300,
+  "companies_processed": 300,
+  "complete": true,
+  "companies_retrieved": 257,
+  "reports": 973,
+  "known_positive": 13,
+  "known_negative": 881,
+  "censored": 79,
+  "company_failures": 43,
+  "run_date": "2026-12-18",
+  "missing_fields": {
+    "revenue": 292,
+    "net_income": 85,
+    "total_assets": 66,
+    "total_liabilities": 166,
+    "current_assets": 232,
+    "current_liabilities": 225,
+    "equity": 77,
+    "operating_cash_flow": 112,
+    "cash": 216,
+    "retained_earnings": 116
+  }
+}
